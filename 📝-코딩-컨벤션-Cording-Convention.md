@@ -1,33 +1,44 @@
 ## 이름 규칙(Naming Rules) - 변수, 함수, 클래스, 메소드 등
-### PascalCase (파스칼 케이스)
-* 첫글자와 이어지는 단어의 첫글자를 대문자로 표기하는 방법
-* 예) GoodPerson, MyKakaoCake, IAmDeveloper
-### camelCase (카멜 케이스)
+
+### camelCase (카멜 케이스) - html/css/js
 * 첫단어는 소문자로 표기하지만, 이어지는 단어의 첫글자는 대문자로 표기하는 방법
 * 예) goodPerson, myKakaoCake, iAmDeveloper
-### snake_case (스네이크 케이스)
-* 모든 단어를 소문자로 표기하고, 단어를 언더바(_) 로 연결하는 방법
-*예) good_person, my_kakao_cake, i_am_developer
 
 ## 변수명
 * 값이 변하지 않는 변수는 const를, 값이 변하는 변수는 let을 사용하여 선언한다.
-* const를 let 보다 위에 선언한다.
-* const와 let은 사용 시점에 선언 및 할당을 한다.
+* const를 let 보다 위에 선언한다. 
+* const는 모든 페이지의 상단에 작성한다.
+* let은 사용 시점에 선언 및 할당을 한다.
 * var는 절대로 사용하지 않도록 한다.
 
 ## 함수명
-* 함수명을 작성할 때는 동사+명사 형태로 구성합니다.
+* 함수명을 작성할 때는 동사+명사 형태로 구성한다.
 * ex) getUserInfomation()
 
-## Boolean 타입의 변수명
+## Boolean 타입의 변수명 (return 값)
 is 라는 접두사(prefix) 를 사용
-* is_human = True    # 사람인지 아닌지
-* is_animal = False  # 동물인지 아닌지
-* is_exist = True    # 존재하는지 안하는지
-* is_final_data = False  # 마지막 데이터인지 아닌지
+* isHuman = True    # 사람인지 아닌지
+* isAnimal = False  # 동물인지 아닌지
+* isExist = True    # 존재하는지 안하는지
+* isFinalData = False  # 마지막 데이터인지 아닌지
 
 ## 배열과 객체
 * 배열과 객체는 반드시 리터럴로 선언한다.
+* // Bad
+* const emptyArr = new Array();
+* const arr = new Array(1, 2, 3, 4, 5);
+* const emptyObj = new Object();
+* const obj = new Object();
+
+* // Good
+* const emptyArr = [];
+const arr = [1, 2, 3, 4, 5];
+const emptyObj = {};
+const obj = {
+  pro1: 'val1', 
+  pro2: 'val2'
+};
+
 * 배열 복사 시 순환문을 사용하지 않는다. <br>
 복잡한 객체를 복사할 때 전개 연산자를 사용하면 좀 더 명확하게 정의할 수 있고 가독성이 좋아진다.
 * 배열의 시작 괄호 안에 요소가 줄 바꿈으로 시작되었다면 끝 괄호 이전에도 일관된 줄 바꿈 해야한다.
