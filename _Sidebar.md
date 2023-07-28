@@ -11,7 +11,7 @@
 * [로그인](https://github.com/Rbochill/Rbochill/wiki)
 * [장바구니](https://github.com/Rbochill/Rbochill/wiki)
 ## Sprint Meeting
-* [2023년 7월 27일 목요일]()
+* [2023년 7월 27일(목)]()
 * [2023년 7월 28일 금요일]()
 * [2023년 7월 29일 토요일]
 * [2023년 7월 30일 일요일]
