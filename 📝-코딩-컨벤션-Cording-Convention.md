@@ -199,8 +199,8 @@ var someValue = data1; /* 여러 줄 주석 */
 var someValue = data1; // 주석 표시 전후 공백
 ```
 * 각 의미에 맞는 주석을 아래와 같이 작성한다.
-```md
-<span style="color: red"//! - help me
+```js
+//! - help me
 //# - 함수
 //% - 변수
 //  - 메모용도
