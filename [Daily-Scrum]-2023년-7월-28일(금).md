@@ -35,7 +35,7 @@
 ### 신동혁🐳
 - ✅ organization 프로필 이미지 변경
 - ✅ 프로젝트 Lable 분류 및 생성
-- ✅ asset
+
 
 <br/>
 
