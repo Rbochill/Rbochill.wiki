@@ -19,5 +19,5 @@
 * [2023년 8월 01일(화)
 * [2023년 8월 02일(수)]
 ## Daily Scrum
-* [2023년 7월 29일]()
+* [2023년 7월 29일(토)](https://github.com/Rbochill/Rbochill/wiki/%5BDaily-Scrum%5D-2023%EB%85%84-7%EC%9B%94-29%EC%9D%BC(%ED%86%A0))
 
