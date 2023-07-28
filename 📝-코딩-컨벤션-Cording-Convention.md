@@ -1,4 +1,3 @@
-# 📝 코딩 컨벤션 Cording Convention
 
 ## 이름 규칙(Naming Rules) - 변수, 함수, 클래스, 메소드 등
 ### PascalCase (파스칼 케이스)
