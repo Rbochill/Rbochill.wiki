@@ -1,6 +1,6 @@
 # [Home](https://github.com/Rbochill/Rbochill/wiki)
 # [Convention](https://github.com/Rbochill/Rbochill/wiki)
-* ### [Cording Convention](https://github.com/Rbochill/Rbochill/wiki)
+* ### [Cording Convention](https://github.com/Rbochill/Rbochill/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-Cording-Convention#-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-cording-convention)
 * ### [Commit Convention](https://github.com/Rbochill/Rbochill/wiki)
 # [Cord Review](https://github.com/Rbochill/Rbochill/wiki)
 * ### [header](https://github.com/Rbochill/Rbochill/wiki)
