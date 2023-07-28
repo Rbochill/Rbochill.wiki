@@ -4,20 +4,20 @@
 * [📝 커밋 컨벤션 Commit Convention](https://github.com/Rbochill/Rbochill/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-Commit-Convention#-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-commit-convention)
 
 ## Cord Review
-* [header](https://github.com/Rbochill/Rbochill/wiki)
-* [footer](https://github.com/Rbochill/Rbochill/wiki)
-* [메인](https://github.com/Rbochill/Rbochill/wiki)
-* [회원가입](https://github.com/Rbochill/Rbochill/wiki)
-* [로그인](https://github.com/Rbochill/Rbochill/wiki)
-* [장바구니](https://github.com/Rbochill/Rbochill/wiki)
+* [header]()
+* [footer]()
+* [메인]()
+* [회원가입]()
+* [로그인]()
+* [장바구니]()
 ## Sprint Meeting
 * [2023년 7월 27일(목)]()
-* [2023년 7월 28일 금요일]()
-* [2023년 7월 29일 토요일]
-* [2023년 7월 30일 일요일]
-* [2023년 7월 31일 월요일]
-* [2023년 8월 01일 화요일]
-* [2023년 8월 02일 수요일]
+* [2023년 7월 28일(금)]()
+* [2023년 7월 29일(토)]
+* [2023년 7월 30일(일)]
+* [2023년 7월 31일(월)
+* [2023년 8월 01일(화)
+* [2023년 8월 02일(수)]
 ## Daily Scrum
 * [2023년 7월 29일]()
 
