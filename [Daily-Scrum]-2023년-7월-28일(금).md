@@ -22,7 +22,7 @@
 ### 신승민🐧
 - ✅ Github 프로젝트 organization 생성 및 팀원 초대
 - ✅ 프로젝트 Repository 생성
-- ✅ Mliestone 생성
+- ✅ Milestone 생성
 - ✅ wiki 생성
 - ✅ eslint 셋팅
 - ✅ prettier 셋팅
