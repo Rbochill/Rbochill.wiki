@@ -41,6 +41,9 @@
 ### 신동혁🐳
 - ✅ organization 프로필 이미지 변경
 - ✅ 프로젝트 Lable 분류 및 생성
+- ✅ products 이미지 수집
+- ✅ data.json 작성(products, user)
+- ✅ 카카오톡 오픈톡방 만들기 (봇 설정)
 
 
 <br/>
