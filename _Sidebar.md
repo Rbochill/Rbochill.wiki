@@ -1,7 +1,7 @@
 ## [Home](https://github.com/Rbochill/Rbochill/wiki)
 ## Convention
 * [📝 코딩 컨벤션 Cording Convention](https://github.com/Rbochill/Rbochill/wiki/%F0%9F%93%9D-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-Cording-Convention)
-* [📝 커밋 컨벤션 Commit Convention](https://github.com/Rbochill/Rbochill/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-Commit-Convention#-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-commit-convention)
+* [📝 커밋 컨벤션 Commit Convention](https://github.com/Rbochill/Rbochill/wiki/%F0%9F%93%9D-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-Commit-Convention)
 
 ## Cord Review
 * [header]()
