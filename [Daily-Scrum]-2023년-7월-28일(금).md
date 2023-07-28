@@ -24,6 +24,7 @@
 - ✅ wiki 생성
 - ✅ eslint 셋팅
 - ✅ prettier 셋팅
+- ✅ main 페이지 담당
 
 <br/>
 
