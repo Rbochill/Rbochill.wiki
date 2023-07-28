@@ -1,10 +1,10 @@
 ## 커밋 메시지 구조
-* [타입] 제목
+* [타입] 제목 #이슈번호
 * 본문
 
 ## 예시
-* [Fix] data 수정
-* [Feat] counting 기능 추가<br>
+* [Fix] data 수정 #16
+* [Feat] counting 기능 추가 #20 <br>
 변수 a를 counting으로 설정하였고, <br>
 count함수에 기능을 추가하였습니다.
 
