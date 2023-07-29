@@ -23,7 +23,7 @@
 
 ### 김다인🐻‍❄️
 - ✅ 헤더 HTML / CSS 구현
-- 네비게이션 HTMK /CSS 구현
+- ✅ 네비게이션 HTMK /CSS 구현
 - 푸터 HTML / CSS 구현
 - 장바구니 페이지 HTML / CSS 구현
 
