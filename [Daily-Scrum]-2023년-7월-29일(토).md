@@ -15,12 +15,9 @@
 <br/>
 
 ### 신승민🐧
--  할 일
-- 절대경로 오류 디버깅
-- main페이지 html/css 구현.
-- develop 브랜치 pull(tailwind.config.js 설정)
-- ✅ 한 일
-- 🚨 왜 작동을 안할까..
+- ✅ 절대경로 오류 디버깅
+- ✅ main페이지 html/css 구현.
+- ✅ develop 브랜치 pull(tailwind.config.js 설정)
 
 <br/>
 
