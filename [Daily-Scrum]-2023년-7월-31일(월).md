@@ -45,7 +45,7 @@
 
 ### 정소희🐼
 회원가입을 통해 사용자(user)를 생성하고 관리할 수 있도록 구현
-- Unique ID는 localStorage에 저장하기
+- ✅ Unique ID는 localStorage에 저장하기
 - 다음 번에 로그인 시 Unique ID가 존재한다면 루트 경로로 리디렉션 시키기
 - 어떤 경우든 Unique ID가 유효하지 않다면 사용자에게 알리고 로그인 페이지로 리디렉션 시키기
 - ✅ 한 일
