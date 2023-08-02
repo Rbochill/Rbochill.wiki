@@ -59,7 +59,7 @@ async, await을 이용하여 유저의 정보를 서버로부터 수신
 		// console.log(item); // 객체가 나옴
 		// console.log(item.userId); // 아이디가 나옴
 		return item.userId === inputId.value;
-	});```js
+	});```js <br>
 사용자가 입력한 데이터와 서버에서 가져온 id와 password를 1차 비교
 로컬 스토리지의 unique id와 서버의 unique id로 2차 비교 후 로그인
 
