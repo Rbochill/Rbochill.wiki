@@ -62,14 +62,7 @@ async function handleLogin(e) {
 		return item.userId === inputId.value;
 	});
 
-	const id = inputId.value;
-	const pw = inputPw.value;
-
-	if (usersInform === undefined) {
-		alert('해당 아이디로 등록된 사용자가 없습니다. 정확한 아이디를 입력해 주세요.');
-	} else {
-		let getUserId = usersInform.userId;
-		let getUserPw = usersInform.password;
+// ...
 
 		if (id === getUserId && pw === getUserPw) {
 			const localUniqueId = storage.getItem('uniqueId');
