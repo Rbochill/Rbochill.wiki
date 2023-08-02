@@ -63,19 +63,11 @@ async function handleLogin(e) {
 	});
 
 // ...
-
 		if (id === getUserId && pw === getUserPw) {
 			const localUniqueId = storage.getItem('uniqueId');
 			if (usersInform.uniqueId === localUniqueId) {
 				window.location.href = '/index.html';
-			} else if (localUniqueId === undefined) {
-				alert('실패');
-			}
-		} else {
-			alert('정확한 아이디와 비밀번호를 입력해 주세요.');
-		}
-	}
-}
+
 ```
 <br>
 
